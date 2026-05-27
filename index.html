@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>age calculator</title>
+    <link rel="stylesheet" href="first.css">
+      
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css'>
+</head>
+
+<body>
+    <div class="container">
+
+        <header class="box">
+            <div class="icon1"> <i class="fi fi-rr-calendar" id="icon"></i></div>
+
+            <h1 class="main">Age Calculater</h1>
+            <p id="pa"> Enter your date of birth to calculate your exact age</p>
+            <label for="date" class="hold">Date of Birth</label>
+            <br>
+            <input type="date" id="date" class="input" title="Date of birth" placeholder="YYYY-MM-DD">
+            <div class="btnbox"><button type="button" class="btn" onclick="calculateAge()">Calculate age</button></div>
+            <div>
+                <main class="main1">
+                    <h2 class="h2"> Your Age is</h2>
+                    <div class="boxs">
+                        <div class="box1">
+                            <i class="fi fi-rr-calendar" id="new"></i>
+
+                            <h1 id="years" class="h1">00</h1>
+                            <p>Years</p>
+                        </div>
+                        <div class="box2">
+                            <i class="fi fi-rr-calendar" id="new"></i>
+
+                            <h1  id ="months" class="h1">00</h1>
+                            <p>Months</p>
+                        </div>
+                        <div class="box3">
+                            <i class="fi fi-rr-calendar" id="new"></i>
+                            <h1 id="days" class="h1">00</h1>
+                            <span>Days</span>
+                        </div>
+                    </div>
+                </main>
+            </div>
+            <footer>
+<p class="name">Age calculater as on:<span> may 2026</span></p>
+    </footer>
+        </header>
+         
+    </div>
+    
+<script src="first.js"></script>
+</body>
+
+</html>
